@@ -1,15 +1,10 @@
 name: Build
 
-on:
-  push:
-    branches: master
-  pull_request:
-    branches: master
-
+on: push
 jobs:
   build-void:
     name: Build
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     strategy:
       fail-fast: false
